@@ -7,4 +7,4 @@
 
 # Out of Scope
 
-* Design, response or otherwise, is **not** in scope until #2 is finished.
+* Design, response or otherwise, is **not** in scope until [#2](https://github.com/Foursevens/f7-wordpress-theme/issues/2) is finished.
