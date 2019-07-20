@@ -7,4 +7,4 @@
 
 # Out of Scope
 
-* Design, response or otherwise, is **not** in scope at the moment.
+* Design, response or otherwise, is **not** in scope until #2 is finished.
