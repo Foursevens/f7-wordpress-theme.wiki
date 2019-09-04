@@ -4,6 +4,7 @@
 * All data is sourced from Wordpress via GraphQL.
 * The HTML document is structured with sound [semantic HTML](https://en.wikipedia.org/wiki/Semantic_HTML).
 * All images are loaded lazily, and included in a responsive format.
+* All content is localized if possible.
 
 # Out of Scope
 
