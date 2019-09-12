@@ -6,7 +6,3 @@
 * All images are loaded lazily, and included in a responsive format.
 * All content is localized if possible.
 * Everything is responsively designed.
-
-# Out of Scope
-
-* Design, response or otherwise, is **not** in scope until [#2](https://github.com/Foursevens/f7-wordpress-theme/issues/2) is finished.
